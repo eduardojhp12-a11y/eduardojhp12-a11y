@@ -73,7 +73,7 @@ Mi enfoque está en las soluciones escalables, la experiencia de usuario y la re
 
 ## 🚀 Proyectos destacados
 
-### [Likecode-Sitio-web](https://github.com/eduardojhp12-a11y/Likecode-Sitio-web)
+### 🌐 Likecode-Sitio-web
 Sitio web para una agencia de software que presenta servicios de páginas web, tiendas en línea, aplicaciones y sistemas a medida.
 
 **Stack:** HTML · CSS · JavaScript
@@ -83,7 +83,7 @@ Sitio web para una agencia de software que presenta servicios de páginas web, t
   <a href="https://eduardojhp12-a11y.github.io/Likecode-Sitio-web/"><img src="https://img.shields.io/badge/Live-Demo-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Demo en vivo" /></a>
 </p>
 
-### [Catalogo-de-Ropa-nuevo](https://github.com/eduardojhp12-a11y/Catalogo-de-Ropa-nuevo)
+### 👕 Catalogo-de-Ropa-nuevo
 Catálogo de ropa con búsqueda, filtros por categoría, detalle de productos, carrito y envío de pedidos por WhatsApp.
 
 **Stack:** HTML · CSS · JavaScript · PWA
