@@ -19,7 +19,7 @@
 
 Tengo experiencia práctica en desarrollo web y aplicaciones, desde el frontend hasta el backend y las soluciones en la nube. Trabajo con HTML, CSS, JavaScript, React, React Native y WordPress para crear interfaces dinámicas, aplicaciones móviles y portales autogestionables.
 
-También desarrollo soluciones con Node.js, Python y C++, gestiono bases de datos con MySQL, PostgreSQL y MongoDB, y trabajo con AWS y Appwrite. Además, cuento con experiencia en soporte técnico, mantenimiento de equipos y resolución de incidencias.
+También desarrollo soluciones con Node.js, Python y C++, gestiono bases de datos con MySQL, PostgreSQL y MongoDB, y trabajo con AWS y Además, cuento con experiencia en soporte técnico, mantenimiento de equipos y resolución de incidencias.
 
 Mi enfoque está en las soluciones escalables, la experiencia de usuario y la resolución de problemas reales.
 
@@ -47,7 +47,7 @@ Mi enfoque está en las soluciones escalables, la experiencia de usuario y la re
   <img src="https://antigravity.google/favicon.svg" width="48" height="48" alt="Antigravity" />
 </p>
 
-**Backend y cloud:** Node.js · Python · C++ · AWS · Appwrite  
+**Backend y cloud:** Node.js · Python · C++ · AWS   
 **Bases de datos:** MySQL · PostgreSQL · MongoDB  
 **Gestión web:** WordPress  
 **Hosting:** Hostinger  
