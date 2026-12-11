@@ -35,7 +35,7 @@ Mi enfoque está en las soluciones escalables, la experiencia de usuario y la re
   <img src="https://skillicons.dev/icons?i=react,wordpress&perline=6" alt="React y WordPress" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnative/reactnative-original.svg" width="48" height="48" alt="React Native" />
 </p>
-
+**Frontend y aplicaciones:** React · React Native · WordPress
 
 ### Backend & Bases de datos
 <p align="center"><img src="https://skillicons.dev/icons?i=nodejs,mysql,postgres,mongodb&perline=6" alt="Node.js, MySQL, PostgreSQL y MongoDB" /></p>
@@ -72,6 +72,35 @@ Mi enfoque está en las soluciones escalables, la experiencia de usuario y la re
 - **Soporte técnico:** mantenimiento de equipos, resolución de incidencias y soporte al usuario.
 
 ## 🚀 Proyectos destacados
+
+### [Likecode-Sitio-web](https://github.com/eduardojhp12-a11y/Likecode-Sitio-web)
+Sitio web para una agencia de software que presenta servicios de páginas web, tiendas en línea, aplicaciones y sistemas a medida.
+
+**Stack:** HTML · CSS · JavaScript
+
+<p>
+  <a href="https://github.com/eduardojhp12-a11y/Likecode-Sitio-web"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Código fuente en GitHub" /></a>
+  <a href="https://eduardojhp12-a11y.github.io/Likecode-Sitio-web/"><img src="https://img.shields.io/badge/Live-Demo-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Demo en vivo" /></a>
+</p>
+
+### [Catalogo-de-Ropa-nuevo](https://github.com/eduardojhp12-a11y/Catalogo-de-Ropa-nuevo)
+Catálogo de ropa con búsqueda, filtros por categoría, detalle de productos, carrito y envío de pedidos por WhatsApp.
+
+**Stack:** HTML · CSS · JavaScript · PWA
+
+<p>
+  <a href="https://github.com/eduardojhp12-a11y/Catalogo-de-Ropa-nuevo"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Código fuente en GitHub" /></a>
+  <a href="https://eduardojhp12-a11y.github.io/Catalogo-de-Ropa-nuevo/"><img src="https://img.shields.io/badge/Live-Demo-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Demo en vivo" /></a>
+</p>
+
+### 🛍️ Tienda online de moda
+Tienda de ropa en línea con catálogo de productos, categorías, ofertas, carrito de compras y lista de deseos.
+
+**Stack:** WordPress · WooCommerce
+
+<p>
+  <a href="https://linen-kudu-148276.hostingersite.com/"><img src="https://img.shields.io/badge/Live-Demo-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visitar tienda online de moda" /></a>
+</p>
 
 ### 🚌 Página de información de BusTracker
 Sitio informativo de BusTracker con secciones sobre sus funcionalidades, equipo, solución y resultados.
